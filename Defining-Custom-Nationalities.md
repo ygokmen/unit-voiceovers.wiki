@@ -1,5 +1,3 @@
-# Custom Nationality Instructions
-
 **Terms:**
 * Nationality: Describes the overall set of sounds for a side or faction. Default nationalities include: "EAST", "GUER", and "WEST"
 * Definitions: Describes the array variables set with certain sound class names that will be used by the UVO framework for various actions.
