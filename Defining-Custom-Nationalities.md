@@ -1,8 +1,8 @@
 **Terms:**
 * Nationality: Describes the overall set of sounds for a side or faction. Default nationalities include: "EAST", "GUER", and "WEST"
-* Definitions: Describes the array variables set with certain sound class names that will be used by the UVO framework for various actions.
+* Definitions: Describes the array variables set with certain sound class names that will be used by the UVO framework for various actions/phrases.
 
-By default, there are 3 nationalities UVO uses for each combative side in Arma: EAST, GUER, and WEST. These are inherited from the SoldierEB, SoldierGB, and SoldierWB classes. Each nationality is basically a sound set of various phrases.
+By default, there are 3 nationalities UVO uses for each combative side in Arma: EAST, GUER, and WEST. These are inherited from the SoldierEB, SoldierGB, and SoldierWB classes respectively. Each nationality is basically a sound set of various phrases.
 
 In order for UVO to use phrases correctly, we set up "definitions" for these sound samples. A definition is just an array variable full of sound class names that correspond to the type of action/phrase the variable is named after.
 
