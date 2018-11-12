@@ -1,1 +1,47 @@
-...
+**Terms:**
+* Nationality: Describes the overall set of sounds for a side or faction. Default nationalities include: "EAST", "GUER", and "WEST"
+* Definitions: Describes the array variables set with certain sound class names that will be used by the UVO framework for various actions/phrases.
+
+By default, there are 3 "nationalities" UVO has for each combative side in Arma: EAST, GUER, and WEST. These are inherited from the SoldierEB, SoldierGB, and SoldierWB classes respectively. Each nationality is basically a sound set of various phrases.
+
+In order for UVO to use phrases correctly, we set up "definitions" for these sound samples. A definition is just an array full of sound class names that correspond to the type of action/phrase the definition is named after.
+The sound class names can be whatever you define them as in your CfgSounds config.
+
+In order to create a nationality, you must either call `UVO_fnc_createNationalityFromConfig` or `UVO_fnc_createNationality` from mission preInit. See more info about these functions below.
+
+```
+UVO_fnc_createNationalityFromConfig
+
+Parameters:
+0: Valid nationality config <CONFIG>
+
+Return Value:
+Nothing
+
+Example:
+[configFile >> "UVO_myCustomNationalityConfig"] call UVO_fnc_createNationalityFromConfig
+```
+```
+UVO_fnc_createNationality
+
+Parameters:
+0: Nationality name/suffix <STRING>
+1: Path to sound set definition file <STRING>
+2: Definitions array <ARRAY>
+
+Return Value:
+Nothing
+
+Example:
+See Template
+```
+
+# Create Custom Nationality via Mod
+
+If you want to define a custom nationality via mod, you will need to:
+1. Create a CfgSounds config of all the sounds you will use. See the BI wiki for more information on this: [https://community.bistudio.com/wiki/Description.ext#CfgSounds](https://community.bistudio.com/wiki/Description.ext#CfgSounds)
+2. Create a nationality definition config following [this template](https://github.com/the0utsider/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/myCustomNationalityConfig.hpp)
+3. Include the config in your mod's config.cpp
+4. Add an [Extended PreInit Event Handler](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) to your mission's description.ext. [See our template](https://github.com/the0utsider/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/description.ext).
+
+If you want to see how the functions are used all together, see our test-bed mission [here](https://github.com/the0utsider/unit-voiceovers/tree/master/Custom%20Nationality%20Templates/CustomNationalityTest.Stratis).
