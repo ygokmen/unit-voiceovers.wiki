@@ -36,12 +36,19 @@ Example:
 See Template
 ```
 
-# Create Custom Nationality via Mod
+# Create Custom Nationality via Config (Mod)
 
-If you want to define a custom nationality via mod, you will need to:
+If you want to define a custom nationality via config, you will need to:
 1. Create a CfgSounds config of all the sounds you will use. See the BI wiki for more information on this: [https://community.bistudio.com/wiki/Description.ext#CfgSounds](https://community.bistudio.com/wiki/Description.ext#CfgSounds)
 2. Create a nationality definition config following [this template](https://github.com/the0utsider/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/myCustomNationalityConfig.hpp)
-3. Include the config in your mod's config.cpp
-4. Add an [Extended PreInit Event Handler](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) that calls `UVO_fnc_createNationalityFromConfig` to your mission's description.ext. [See our template](https://github.com/the0utsider/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/description.ext).
+3. Include the custom nationality config in your mod's config.cpp.
+4. Add an [Extended PreInit Event Handler](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) that calls `UVO_fnc_createNationalityFromConfig` to either your mod's config.cpp or your mission's description.ext. [See our template](https://github.com/the0utsider/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/description.ext).
 
-If you want to see how the functions are used all together, see our test-bed mission [here](https://github.com/the0utsider/unit-voiceovers/tree/master/Custom%20Nationality%20Templates/CustomNationalityTest.Stratis).
+# Create Custom Nationality via Script
+
+If you want to define a custom nationality via script, you will need to:
+1. Create a CfgSounds config of all the sounds you will use. See the BI wiki for more information on this: [https://community.bistudio.com/wiki/Description.ext#CfgSounds](https://community.bistudio.com/wiki/Description.ext#CfgSounds)
+2. Create a script calling `UVO_fnc_createNationality` following [this template](https://github.com/the0utsider/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/myCustomNationality.sqf)
+3. Add an [Extended PreInit Event Handler](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) that calls your script in your mission's description.ext. [See our template](https://github.com/the0utsider/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/description.ext).
+
+If you want to see how the functions are used together, see our test-bed mission [here](https://github.com/the0utsider/unit-voiceovers/tree/master/Custom%20Nationality%20Templates/CustomNationalityTest.Stratis).
