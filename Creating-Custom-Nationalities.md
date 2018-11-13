@@ -26,7 +26,7 @@ UVO_fnc_createNationality
 
 Parameters:
 0: Nationality name/suffix <STRING>
-1: Factions <ARRAY>
+1: Array of faction class strings <ARRAY>
 2: Definitions array <ARRAY>
 
 Return Value:
