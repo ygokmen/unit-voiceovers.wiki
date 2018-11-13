@@ -26,7 +26,7 @@ UVO_fnc_createNationality
 
 Parameters:
 0: Nationality name/suffix <STRING>
-1: Path to sound set definition file <STRING>
+1: Factions <ARRAY>
 2: Definitions array <ARRAY>
 
 Return Value:
