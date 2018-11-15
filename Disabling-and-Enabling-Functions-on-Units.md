@@ -1,3 +1,5 @@
+**Disabling**
+
 If you wish to disable UVO on a specific unit, use the following function (via `remoteExec` if playing multiplayer). This will remove all the event handlers and variables added to the unit by UVO.
 ```
 UVO_fnc_disableUVO
@@ -8,6 +10,8 @@ Parameters:
 Example:
 [_myUnit] remoteExec ["UVO_fnc_disableUVO",_myUnit];
 ```
+
+**Enabling (after disabling)**
 
 If you wish to re-enable UVO on a specific unit, use the following function (via `remoteExec` if playing multiplayer).
 Default nationality options are: "EAST", "GUER", and "WEST" (you may also assign custom nationalities in the 2nd parameter). This will add necessary event handlers and variables to the object to be used by UVO.
