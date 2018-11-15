@@ -51,4 +51,24 @@ If you want to define a custom nationality via script, you will need to:
 2. Create a script calling `UVO_fnc_createNationality` following [this template](https://github.com/the0utsider/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/myCustomNationality.sqf)
 3. Add an [Extended PreInit Event Handler](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) that calls your script in your mission's description.ext. [See our template Extended PreInit EH](https://github.com/the0utsider/unit-voiceovers/blob/master/Custom%20Nationality%20Templates/description.ext).
 
-If you want to see how the functions are used together, see our test-bed mission [here](https://github.com/the0utsider/unit-voiceovers/tree/master/Custom%20Nationality%20Templates/CustomNationalityTest.Stratis).
+_If you want to see how the functions are used together, see our test-bed mission [here](https://github.com/the0utsider/unit-voiceovers/tree/master/Custom%20Nationality%20Templates/CustomNationalityTest.Stratis)._
+
+# Setting a faction to an already created nationality
+
+In case you want to assign different default nationalities to certain factions, or if a modded faction has incorrect class inheritance, you can use `UVO_fnc_setNationality` to assign a nationality to the faction. This function should be called via XEH preInit. See below for more information on this function.
+
+_Note: In the current implementation, factions can only have 1 custom nationality assigned to them beyond the default. Any more will not be used._
+
+```
+UVO_fnc_setNationality
+
+Parameters:
+0: Nationality name (Available Default Options: "EAST","GUER","WEST") <STRING>
+1: Array of faction class strings <ARRAY>
+
+Return Value:
+Nothing
+
+Example:
+['WEST',['BLU_F','IND_F']] call UVO_fnc_setNationality;
+```
