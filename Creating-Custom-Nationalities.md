@@ -1,5 +1,5 @@
 * [Create Custom Nationality via Config (Mod)](https://github.com/the0utsider/unit-voiceovers/wiki/Creating-Custom-Nationalities#create-custom-nationality-via-config-mod)
-*[Create Custom Nationality via Script](https://github.com/the0utsider/unit-voiceovers/wiki/Creating-Custom-Nationalities#create-custom-nationality-via-script)
+* [Create Custom Nationality via Script](https://github.com/the0utsider/unit-voiceovers/wiki/Creating-Custom-Nationalities#create-custom-nationality-via-script)
 * [Setting a faction to an already created nationality](https://github.com/the0utsider/unit-voiceovers/wiki/Creating-Custom-Nationalities#setting-a-faction-to-an-already-created-nationality)
 
 
