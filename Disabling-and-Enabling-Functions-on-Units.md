@@ -12,7 +12,7 @@ Example:
 If you wish to re-enable UVO on a specific unit, use the following function (via `remoteExec` if playing multiplayer).
 Default nationalities options are: "EAST", "GUER", and "WEST"
 
-_Note: Using this function before using the disable function will cause problems.
+_Note: Using this function before using the disable function will cause problems._
 
 See [Creating Custom Nationalities](https://github.com/the0utsider/unit-voiceovers/wiki/Creating-Custom-Nationalities) for more info on nationalities.
 ```
