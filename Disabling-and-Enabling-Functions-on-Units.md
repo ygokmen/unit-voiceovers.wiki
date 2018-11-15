@@ -10,8 +10,7 @@ Example:
 ```
 
 If you wish to re-enable UVO on a specific unit, use the following function (via `remoteExec` if playing multiplayer).
-Default nationalities options are: "EAST", "GUER", and "WEST"
-This will add necessary event handlers and variables to the object to be used by UVO.
+Default nationalities options are: "EAST", "GUER", and "WEST." This will add necessary event handlers and variables to the object to be used by UVO.
 
 _Note: Using this function before using the disable function will cause problems._
 
