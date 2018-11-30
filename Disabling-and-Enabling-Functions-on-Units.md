@@ -10,8 +10,11 @@ UVO_fnc_disableUVO
 Parameters:
 0: Unit to disable UVO on <OBJECT>
 
-Example:
+Examples:
 [_myUnit] remoteExec ["UVO_fnc_disableUVO",_myUnit];
+
+(Using CBA_fnc_addClassEventHandler to disable UVO on all units that inherit the "SoldierGB" class)
+["SoldierGB","initPost",{(_this # 0) call UVO_fnc_disableUVO}] call CBA_fnc_addClassEventHandler;
 ```
 
 **Enabling (after disabling)**
