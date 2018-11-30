@@ -1,6 +1,9 @@
 **Disabling**
 
 If you wish to disable UVO on a specific unit, use the following function (via `remoteExec` if playing multiplayer). This will remove all the event handlers and variables added to the unit by UVO.
+
+_Note: Using this function will disable the kill confirmation when unit is killed._
+
 ```
 UVO_fnc_disableUVO
 
