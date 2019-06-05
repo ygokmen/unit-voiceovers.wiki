@@ -63,7 +63,7 @@ _If you want to see how the functions are used together, see our test-bed missio
 
 In case you want to assign different default nationalities to certain factions, or if a modded faction has incorrect class inheritance, you can use `UVO_fnc_setNationality` to assign a nationality to the faction. This function should be called via XEH preInit. See below for more information on this function.
 
-_Note: In the current implementation, factions can only have 1 custom nationality assigned to them beyond the default. Any more will not be used._
+_Note: In the current implementation, factions can only have 1 custom nationality assigned to them beyond the Default. Any more will not be used._
 
 ```
 UVO_fnc_setNationality
